@@ -1,5 +1,6 @@
 # Домашнее задание к занятию «Система мониторинга Zabbix. Часть 2»
 
+**Студент:** Роман Кузнецов
 
 ---
 
@@ -9,7 +10,7 @@
 - **`CPU utilization`** — ключ `system.cpu.util[,user,avg1]`, тип `Numeric (float)`, единицы `%`, интервал `30s`.
 - **`Memory utilization`** — ключ `vm.memory.size[pused]`, тип `Numeric (float)`, единицы `%`, интервал `30s`.
 
-![Шаблон Zadanie_1](Screenshot_6.png)
+![Шаблон Zadanie_1](Screenshot_7.1.png)
 
 ---
 
@@ -25,9 +26,9 @@
 
 ### Проверка поступления данных (`Monitoring → Latest data`)
 
-![Последние данные — фильтр](Screenshot_7.1.png)
+![Последние данные — фильтр](Screenshot_6.png)
 
-![Последние данные — значения CPU и Memory](Screenshot_6.2.png)
+![Последние данные — значения CPU и Memory](Screenshot_7.png)
 
 ---
 
@@ -38,3 +39,4 @@
 - **`Memory utilization (%)`**
 
 ![Дашборд Задание 4](Screenshot_7.2.png)
+
